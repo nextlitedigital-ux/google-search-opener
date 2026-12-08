@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Google Search Opener</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --badge-bg: #eff6ff;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem 2.25rem;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--badge-bg);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.65rem;
+    }
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.75rem;
+      line-height: 1.25;
+      color: #0f172a;
+    }
+    .meta {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin: 1.75rem 0 0.6rem;
+      color: #0f172a;
+    }
+    p {
+      margin: 0 0 0.95rem;
+      color: var(--text);
+    }
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.35rem;
+    }
+    li {
+      margin-bottom: 0.45rem;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: #f1f5f9;
+      padding: 0.12rem 0.35rem;
+      border-radius: 4px;
+    }
+    .highlight-box {
+      background: #f8fafc;
+      border-left: 4px solid var(--accent);
+      padding: 0.95rem 1.15rem;
+      border-radius: 0 8px 8px 0;
+      margin: 1.25rem 0;
+    }
+    footer {
+      margin-top: 2.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">Chrome Extension Privacy Policy</span>
+      <h1>Privacy Policy for Google Search Opener</h1>
+      <p class="meta">Effective Date: December 8, 2026 &bull; Extension Version: 1.3.3</p>
+    </header>
+
+    <div class="highlight-box">
+      <strong>Summary:</strong> Google Search Opener operates entirely locally in your browser. It does <strong>not</strong> collect, transmit, sell, or share any personal information, browsing history, or search data with the developer or any third party.
+    </div>
+
+    <h2>1. Overview</h2>
+    <p>
+      <strong>Google Search Opener</strong> is a browser extension designed for a single purpose: automatically opening eligible organic search results in background tabs, one at a time, on supported search engines (Google Search across 23 regional domains, Brave Search, Microsoft Bing, Yahoo! Search, and DuckDuckGo), while skipping advertisements, sponsored results, and excluded domains.
+    </p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>
+      To perform its core functionality without opening duplicate tabs, the extension uses Chrome's built-in storage APIs (<code>chrome.storage.local</code> and <code>chrome.storage.session</code>) exclusively on your local device to save:
+    </p>
+    <ul>
+      <li><strong>Processed Search Result URLs:</strong> Normalized URLs of organic search results already opened during your searches, so the extension skips previously opened links when you pause, resume, paginate, or revisit results.</li>
+      <li><strong>Opened URL Counts &amp; Session Queue State:</strong> The number of tabs opened for a search session (displayed on the toolbar badge) and temporary active tab queue state while running or paused.</li>
+    </ul>
+    <p>
+      All stored records remain strictly inside your browser's local storage. No external servers, analytics scripts, or remote databases are used.
+    </p>
+
+    <h2>3. Data Collection, Sharing &amp; Chrome Web Store Disclosures</h2>
+    <ul>
+      <li><strong>No External Collection:</strong> We do not collect or transmit personally identifiable information, health data, financial information, authentication credentials, personal communications, location data, or browsing history to any external server.</li>
+      <li><strong>No Sale or Transfer:</strong> We do not sell or transfer user data to third parties.</li>
+      <li><strong>Single-Purpose Use Only:</strong> Local data is used solely to provide and maintain the extension's search-result opening functionality and is never used for unrelated purposes, advertising, creditworthiness, or lending decisions.</li>
+    </ul>
+
+    <h2>4. Permissions Explained</h2>
+    <ul>
+      <li><strong>Host Permissions (Supported Search Engines Only):</strong> Grants access strictly to supported Google, Brave, Bing, Yahoo!, and DuckDuckGo search result pages to identify organic search links, filter out ads/excluded domains, and locate pagination controls. The extension does not access unrelated websites.</li>
+      <li><strong><code>scripting</code>:</strong> Injects the extension's content script and stylesheet into supported search result pages to detect eligible links, highlight processed URLs, and manage pagination.</li>
+      <li><strong><code>storage</code> &amp; <code>unlimitedStorage</code>:</strong> Stores processed URL records, tab counts, and session state locally in your browser so duplicate tabs are avoided across searches.</li>
+    </ul>
+
+    <h2>5. How to Control or Delete Your Data</h2>
+    <p>
+      Because all data is stored locally in your browser, you have full control over it at any time:
+    </p>
+    <ul>
+      <li>You can clear the extension's local storage via Chrome's Developer Tools or site/extension storage settings.</li>
+      <li>Uninstalling or removing <strong>Google Search Opener</strong> from <code>chrome://extensions</code> permanently deletes all locally stored records associated with the extension.</li>
+    </ul>
+
+    <h2>6. Changes to This Privacy Policy</h2>
+    <p>
+      If this privacy policy is updated in future versions of the extension, the revised policy and updated effective date will be posted on this page.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      If you have questions about this Privacy Policy or the extension's data practices, please contact the developer through the support contact listed on the Google Search Opener Chrome Web Store listing page.
+    </p>
+
+    <footer>
+      &copy; 2026 Google Search Opener. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
